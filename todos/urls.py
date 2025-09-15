@@ -5,3 +5,8 @@ urlpatterns = [
     path("", TodoListView.as_view(), name="todo_list"),
     path("create", TodoCreateView.as_view(), name="todo_create")
 ]
+from .views import TodoListView
+
+urlpatterns = [
+    path("", TodoListView.as_view(), name="todo_list"),
+    ]

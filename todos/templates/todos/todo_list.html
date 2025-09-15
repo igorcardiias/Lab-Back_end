@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
@@ -10,7 +11,9 @@
     {% for todo in todos %}
       <li><strong>{{ todo.title }}</strong> - {{ todo.description }}
     {% empty %}
-      <li>Nenhuma tarefa cadastrada</li>
+
+      <li>Nenhuma tarefa cadastrada </li>
+
     {% endfor %}
   </ul>
 </body>
