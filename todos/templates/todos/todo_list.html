@@ -1,20 +1,14 @@
 <!DOCTYPE html>
-
-<html lang="pt-br">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Lista de Tarefas</title>
+    <title>Lista de Tarefas</title>
 </head>
 <body>
-  <h1>Lista de Tarefas</h1>
-  <ul>
-    {% for todo in todos %}
-      <li><strong>{{ todo.title }}</strong> - {{ todo.description }}
-    {% empty %}
-
-      <li>Nenhuma tarefa cadastrada </li>
-
-    {% endfor %}
-  </ul>
+    <h1>Minhas Tarefas</h1>
+    <ul>
+        {% for todo in object_list %}
+            <li>{{ todo.title }} - {{ todo.description }}</li>
+        {% endfor %}
+    </ul>
 </body>
 </html>
